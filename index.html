@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geodex: Atlas and Geography</title>
+<meta name="description" content="Geography games and an interactive 3D atlas. Free on the App Store.">
+<meta property="og:title" content="Geodex: Atlas and Geography">
+<meta property="og:image" content="https://eduardopach05.github.io/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050914;color:#eef2fa;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#ffc94d}
+main{max-width:1040px;margin:0 auto;padding:20px 20px 56px}
+.lang{text-align:right}
+.lang button{background:none;border:1px solid #33405c;color:#eef2fa;border-radius:20px;padding:8px 16px;font:inherit;font-size:15px}
+.hero{padding:28px 0 36px;max-width:620px}
+.hero img{width:96px;height:96px;border-radius:22px;display:block}
+h1{font-size:clamp(38px,8vw,60px);line-height:1.08;margin:22px 0 12px;letter-spacing:-.02em}
+h2{font-size:26px;margin:48px 0 8px}
+p{margin:0 0 14px;color:#c3cde0;max-width:620px}
+.cta{display:inline-block;margin-top:10px;background:#ffc94d;color:#1a1200;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:14px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity}
+.shots img{width:230px;height:auto;aspect-ratio:9/16;border-radius:18px;flex:none;scroll-snap-align:start}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid #1d2740;font-size:15px}
+footer a{margin-right:20px}
+html[lang=en] .es,html[lang=es] .en{display:none}
+</style>
+</head>
+<body><main>
+<div class="lang"><button type="button" id="l"><span class="en">Español</span><span class="es">English</span></button></div>
+<section class="hero">
+<img src="icon.png" alt="Geodex">
+<h1><span class="en">Learn the whole world by playing</span><span class="es">Apréndete el mundo jugando</span></h1>
+<p class="en">Geodex is a 3D globe full of geography games: countries, capitals, flags, mountains and more. Play alone, take the daily challenges or battle your friends.</p>
+<p class="es">Geodex es un globo en 3D lleno de juegos de geografía: países, capitales, banderas, montañas y más. Juega solo, haz los retos diarios o pelea contra tus amigos.</p>
+<a class="cta" href="https://apps.apple.com/app/id6846234915"><span class="en">Get it free on the App Store</span><span class="es">Descárgala gratis en el App Store</span></a>
+</section>
+<div class="shots">
+<img src="shot1.jpg" alt="Atlas: Brazil"><img src="shot2.jpg" alt="Volcano battle"><img src="shot3.jpg" alt="Eruption daily challenge"><img src="shot4.jpg" alt="Grand Canyon in 3D"><img src="shot5.jpg" alt="Flags and capitals"><img src="shot6.jpg" alt="Games menu">
+</div>
+<section id="support">
+<h2><span class="en">Support</span><span class="es">Soporte</span></h2>
+<p class="en">Found a bug, a wrong answer or have an idea? Send a message to <a href="https://www.instagram.com/geodex.app/">@geodex.app</a> on Instagram. Tell us your phone model and what happened.</p>
+<p class="es">¿Encontraste una falla, una respuesta mal o tienes una idea? Manda mensaje a <a href="https://www.instagram.com/geodex.app/">@geodex.app</a> en Instagram. Dinos qué teléfono tienes y qué pasó.</p>
+</section>
+<footer><a href="privacy.html"><span class="en">Privacy policy</span><span class="es">Aviso de privacidad</span></a><a href="https://www.tiktok.com/@geodex.app">TikTok</a><a href="https://www.instagram.com/geodex.app/">Instagram</a></footer>
+</main>
+<script>
+var h=document.documentElement;if((navigator.language||'').slice(0,2)==='es')h.lang='es';
+document.getElementById('l').onclick=function(){h.lang=h.lang==='es'?'en':'es'};
+</script>
+</body></html>
